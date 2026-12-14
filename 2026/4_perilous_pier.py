@@ -33,7 +33,7 @@ def count_minimum_instructions(barcode):
 
 if __name__ == '__main__':
     cwd = os.getcwd()
-    path_to_input = os.path.join(cwd, '../inputs/pier.txt')
+    path_to_input = os.path.join(cwd, 'inputs/pier.txt')
 
     barcodes =[]
     with open(path_to_input) as f:

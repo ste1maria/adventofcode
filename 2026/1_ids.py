@@ -5,7 +5,7 @@ import math
 
 if __name__ == '__main__':
     cwd = os.getcwd()
-    path_to_input = os.path.join(cwd, '../inputs/ids.txt')
+    path_to_input = os.path.join(cwd, 'inputs/ids.txt')
     input_file = []
 
     with open(path_to_input) as f:

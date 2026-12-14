@@ -60,7 +60,7 @@ def get_maximum_distance(waypoints):
 
 if __name__ == '__main__':
     cwd = os.getcwd()
-    path_to_input = os.path.join(cwd, '../inputs/waypoints.txt')
+    path_to_input = os.path.join(cwd, 'inputs/waypoints.txt')
 
     with open(path_to_input) as f:
         robot_route = f.readline().strip()

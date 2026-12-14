@@ -56,7 +56,7 @@ def sum_of_button_sequences(sequence, layers=None):
 
 if __name__ == '__main__':
     cwd = os.getcwd()
-    path_to_input = os.path.join(cwd, '../inputs/rhytmic_factory.txt')
+    path_to_input = os.path.join(cwd, 'inputs/rhytmic_factory.txt')
     with open(path_to_input) as f:
         combination = f.readline().strip()
 

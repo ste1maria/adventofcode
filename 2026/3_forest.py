@@ -37,7 +37,7 @@ def count_all_squares(coordinates):
 
 if __name__ == '__main__':
     cwd = os.getcwd()
-    path_to_input = os.path.join(cwd, '../inputs/forest.txt')
+    path_to_input = os.path.join(cwd, 'inputs/forest.txt')
 
     trees = []
     with open(path_to_input) as f:
